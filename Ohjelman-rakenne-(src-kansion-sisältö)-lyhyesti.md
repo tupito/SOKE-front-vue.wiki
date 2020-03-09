@@ -1,4 +1,4 @@
-# Ohjelman rakenne (src-kansion sisältö) lyhyesti
+
 
 CSS-tyylit komponenttikohtaisesti...
 
